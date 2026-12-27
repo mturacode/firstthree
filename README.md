@@ -21,6 +21,10 @@ See your video before you shoot it. Then see which shot people left on.
 - that somebody watching muted has learned nothing after 3 seconds
 - that a line needs 4 seconds to say, and has 2
 
+**Make it real.** Every 3D frame can become a photograph with the same framing, pose and light, and every photograph a clip. The example film comes with its pictures. For your own shots, enter your OpenAI key (pictures) or fal key (clips) in the page. The key goes straight from your browser to the service, is never saved, and you pay the service directly.
+
+<p align="center"><img src="docs/real.webp" alt="Five 3D frames, and below them five photographs with the same framing, pose and light" width="820"></p>
+
 **After.** Drop in the finished video. It is cut into its shots, on your computer. Type a few points off your retention chart, like `0:100 1:82 3:61`, and the real drop is pinned to the shot and the words.
 
 <p align="center"><img src="docs/check.png" alt="A retention curve with one drop, and the shot that was on screen" width="820"></p>
@@ -76,6 +80,7 @@ The steepest step always names a moment, also when there is none. With few viewe
 - It predicts nothing. No score, no "viral" percentage. Research can estimate engagement from a video alone ([SnapUGC](https://github.com/dasongli1/SnapUGC_Engagement), 90,000 videos), but an estimate is not your audience.
 - In the tenth real video, a fast music clip, it missed many cuts. It also misses soft fades, and jump cuts where little changes.
 - Speaking time assumes 2.7 words or 4.5 Chinese characters a second. Read it aloud; you may be faster.
+- Pictures from a model can still get hands, objects or the person's face wrong. The five above were made in one go, with no retries. I tested your-own-key pictures and clips against stand-in services, not with a paid key.
 - The film needs a browser with WebGL. A saved video has pictures and words on screen, but no voice.
 - A curve read by eye is as good as your eye.
 

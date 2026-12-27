@@ -29,6 +29,8 @@ Run it as `npx github:mturacode/firstthree`, below `firstthree`. Speak the user'
 4. `firstthree plan plan.json -o board.html`. Change what is marked `!`, unless there is a reason to keep it, and say the reason.
 5. Hand over the page (it plays as a film, and the button saves a video), and one sentence: which shot to film first and why.
 
+6. If they want real pictures: the page has a *Make it real* part for their own OpenAI or fal key. If you have an image tool yourself, use the page's 3D frame as the reference image, keep framing, pose and light, and pass the first picture along so the person stays the same. Never ask for a key in the chat, and never put one into a file. Only invented people, or people who agreed.
+
 ## They have a video
 
 1. `firstthree film video.mp4 -o film.html`. Add `--words file.srt` if there are subtitles or you can transcribe.
