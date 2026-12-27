@@ -1,0 +1,11 @@
+{
+  "title": "Why your coffee is bitter",
+  "ratio": "9:16",
+  "shots": [
+    { "see": "First sip. That face", "frame": "close", "who": 3, "place": "kitchen", "thing": "cup", "act": "sip", "mood": "shocked", "say": "Your coffee is bitter. It's not the beans.", "text": "It's not the beans", "move": "in", "promise": true },
+    { "see": "She gives up on the bag", "frame": "medium", "who": 3, "place": "kitchen", "act": "shrug", "mood": "sad", "say": "I threw away three bags before I found out." },
+    { "see": "A clock next to the kettle", "frame": "thing", "place": "kitchen", "thing": "clock", "say": "Water straight off the boil burns it. Wait forty seconds.", "text": "Wait 40 seconds" },
+    { "see": "From above, both hands on the cup", "frame": "top", "who": 3, "place": "kitchen", "thing": "cup", "say": "Then pour slowly, in circles.", "move": "in" },
+    { "see": "Second sip, all good", "frame": "medium", "who": 3, "place": "kitchen", "thing": "cup", "act": "sip", "mood": "happy", "say": "Same beans. Try it tomorrow morning.", "text": "Same beans." }
+  ]
+}

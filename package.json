@@ -1,0 +1,17 @@
+{
+  "name": "firstthree",
+  "version": "0.1.0",
+  "description": "Turns your idea into a small 3D film before you shoot it, cuts your finished video into shots, and pins the exact shot where viewers left.",
+  "type": "module",
+  "bin": { "firstthree": "bin/firstthree.js" },
+  "files": ["bin", "src", "skills", "examples", ".claude-plugin", ".codex-plugin"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "bench": "node bench/run.js", "stage": "esbuild stage/index.js --bundle --minify --format=iife --global-name=STAGE --target=es2022 --legal-comments=none --outfile=src/stage.min.js",
+    "build": "node bin/firstthree.js web -o docs/index.html" },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "0.182.0" },
+  "keywords": ["storyboard", "video", "shorts", "tiktok", "retention", "hook", "marketing", "claude-code", "codex", "skill"],
+  "repository": "github:mturacode/firstthree",
+  "homepage": "https://mturacode.github.io/firstthree/",
+  "author": "Turac (https://github.com/mturacode)",
+  "license": "MIT"
+}

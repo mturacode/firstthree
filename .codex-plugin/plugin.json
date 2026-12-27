@@ -1,0 +1,37 @@
+{
+  "name": "firstthree",
+  "version": "0.1.0",
+  "description": "Turns your idea into a small 3D film before you shoot it, cuts your finished video into shots, and pins the exact shot where viewers left.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/firstthree",
+  "repository": "https://github.com/mturacode/firstthree",
+  "license": "MIT",
+  "keywords": [
+    "storyboard",
+    "video",
+    "shorts",
+    "retention",
+    "marketing"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "First three",
+    "shortDescription": "Your video, before and after filming",
+    "longDescription": "Turns your idea into a small 3D film before you shoot it, cuts your finished video into shots, and pins the exact shot where viewers left. Works in English, Chinese and Turkish, on your own computer.",
+    "developerName": "Turac",
+    "category": "Marketing",
+    "capabilities": [
+      "Plays your idea as a 3D film with exact times",
+      "Cuts a video into its shots",
+      "Pins viewer drop-offs to a shot"
+    ],
+    "websiteURL": "https://github.com/mturacode/firstthree",
+    "defaultPrompt": [
+      "Make a storyboard for a 20 second video about my product"
+    ],
+    "brandColor": "#19C463"
+  }
+}

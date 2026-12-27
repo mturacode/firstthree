@@ -1,0 +1,12 @@
+import { execFileSync } from 'node:child_process';
+import { FW, FH, FPS } from './film.js';
+const run = (cmd, a, o = {}) => { try { return execFileSync(cmd, a, { maxBuffer: 2 ** 31 - 1, stdio: ['ignore', 'pipe', 'pipe'], ...o }); } catch (e) { if (e.code === 'ENOENT') throw new Error(`This needs ${cmd}. Install ffmpeg, or use the browser page: npx github:mturacode/firstthree web`); throw new Error(`${cmd} could not read this file: ${String(e.stderr ?? e.message).trim().split('\n').at(-1)}`); } };
+/** Small frames and loudness of a film on disk. */
+export function load(file) {
+  const p = JSON.parse(run('ffprobe', ['-v', 'error', '-show_entries', 'stream=codec_type,width,height:stream_side_data=rotation:format=duration', '-of', 'json', file])), v = p.streams?.find((s) => s.codec_type === 'video'); if (!v) throw new Error('There is no picture in this file'); const length = Number(p.format?.duration); if (!(length > 0)) throw new Error('I cannot tell how long this film is'); if (length > 1200) throw new Error('This tool is made for films up to 20 minutes');
+  const raw = run('ffmpeg', ['-v', 'error', '-i', file, '-map', '0:v:0', '-vf', `fps=${FPS},scale=${FW}:${FH}:flags=area`, '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-']), n = FW * FH * 3, frames = []; for (let i = 0; i + n <= raw.length; i += n) frames.push(raw.subarray(i, i + n));
+  let loud = null; if (p.streams.some((s) => s.codec_type === 'audio')) { const b = run('ffmpeg', ['-v', 'error', '-i', file, '-map', '0:a:0', '-ac', '1', '-ar', '8000', '-f', 's16le', '-']), a = new Int16Array(b.buffer.slice(b.byteOffset, b.byteOffset + (b.length & ~1))); loud = loudness(a, 8000, 32768); }
+  const turned = Math.abs(v.side_data_list?.[0]?.rotation ?? 0) % 180 === 90; return { frames, loud, length, fps: FPS, width: turned ? v.height : v.width, height: turned ? v.width : v.height };
+}
+export function loudness(a, rate, full = 1) { const n = Math.round(rate / 10), o = []; for (let i = 0; i < a.length; i += n) { let s = 0, m = Math.min(a.length, i + n); for (let k = i; k < m; k++) s += (a[k] / full) ** 2; o.push(+Math.max(-90, 10 * Math.log10(s / Math.max(1, m - i) + 1e-9)).toFixed(1)); } return o; }
+export const still = (file, t, width = 270) => `data:image/jpeg;base64,${run('ffmpeg', ['-v', 'error', '-ss', t.toFixed(3), '-i', file, '-frames:v', '1', '-vf', `scale=${width}:-2`, '-q:v', '5', '-f', 'mjpeg', '-']).toString('base64')}`;

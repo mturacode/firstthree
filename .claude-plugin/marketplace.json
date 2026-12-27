@@ -1,0 +1,15 @@
+{
+  "name": "firstthree",
+  "description": "Turns your idea into a small 3D film before you shoot it, cuts your finished video into shots, and pins the exact shot where viewers left.",
+  "owner": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "plugins": [
+    {
+      "name": "firstthree",
+      "source": "./",
+      "description": "Turns your idea into a small 3D film before you shoot it, cuts your finished video into shots, and pins the exact shot where viewers left."
+    }
+  ]
+}

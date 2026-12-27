@@ -1,0 +1,19 @@
+{
+  "name": "firstthree",
+  "version": "0.1.0",
+  "description": "Turns your idea into a small 3D film before you shoot it, cuts your finished video into shots, and pins the exact shot where viewers left.",
+  "author": {
+    "name": "Turac",
+    "url": "https://github.com/mturacode"
+  },
+  "homepage": "https://github.com/mturacode/firstthree",
+  "repository": "https://github.com/mturacode/firstthree",
+  "license": "MIT",
+  "keywords": [
+    "storyboard",
+    "video",
+    "shorts",
+    "retention",
+    "marketing"
+  ]
+}
