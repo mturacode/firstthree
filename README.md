@@ -80,7 +80,7 @@ The steepest step always names a moment, also when there is none. With few viewe
 - It predicts nothing. No score, no "viral" percentage. Research can estimate engagement from a video alone ([SnapUGC](https://github.com/dasongli1/SnapUGC_Engagement), 90,000 videos), but an estimate is not your audience.
 - In the tenth real video, a fast music clip, it missed many cuts. It also misses soft fades, and jump cuts where little changes.
 - Speaking time assumes 2.7 words or 4.5 Chinese characters a second. Read it aloud; you may be faster.
-- Pictures from a model can still get hands, objects or the person's face wrong. The five above were made in one go, with no retries. I tested your-own-key pictures and clips against stand-in services, not with a paid key.
+- Pictures from a model can still get hands, objects or the person's face wrong. The five above came from a single run. I tested your-own-key pictures and clips against stand-in services, not with a paid key.
 - The film needs a browser with WebGL. A saved video has pictures and words on screen, but no voice.
 - A curve read by eye is as good as your eye.
 
